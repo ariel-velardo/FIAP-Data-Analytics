@@ -1,0 +1,48 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Ambientes virtuais
+.venv*/
+venv/
+env/
+.conda/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# VS Code (configurações pessoais)
+.vscode/
+*.code-workspace
+
+# Informações sensíveis
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials*.json
+secrets*.json
+token*.json
+
+# Sistema operacional e arquivos temporários
+.DS_Store
+Thumbs.db
+desktop.ini
+*.tmp
+*.bak
+*.swp
+~$*
+
+# Materiais institucionais e de gravação (ficam fora dos repositórios dos estudantes)
+*.pptx
+*.docx
+*.mp4
+*.mov
+*.mkv
