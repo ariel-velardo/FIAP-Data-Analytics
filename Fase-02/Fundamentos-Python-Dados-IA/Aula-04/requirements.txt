@@ -1,0 +1,4 @@
+# Dependências da Aula 4. Instale com: pip install -r requirements.txt
+pandas>=2.2
+plotly>=5.24
+nbformat>=4.2  # usado pelo Plotly para mostrar os gráficos no VS Code
