@@ -12,10 +12,10 @@ A disciplina começa pelo uso da inteligência artificial no trabalho de quem an
 |---|---|---|---|
 | 1 | Uso da IA no mercado de trabalho | IA generativa no trabalho do analista, programação por instruções em linguagem natural (vibe coding), leitura de arquivos CSV, médias, comparações, gráficos de barras e revisão humana dos resultados | [Aula 1](Aula-01/README.md) |
 | 2 | Introdução a Python orientado a objetos e fundamentos da programação | Variáveis, tipos, operadores, `None`, condicionais e operadores lógicos; repetição com `for` e `while`; classes, instâncias, atributos e métodos | [Aula 2](Aula-02/README.md) |
-| 3 | Estruturas de dados e operações básicas | Listas de objetos, dicionários, laço `for`, contadores e acumuladores; o denominador de uma média | Em preparação |
+| 3 | Estruturas de dados e operações básicas | Listas, dicionários, tuplas e conjuntos; pandas: `Series`, `DataFrame`, seleção, filtros, novas colunas, valores ausentes e duplicados; contadores, acumuladores e indicadores, com o denominador de cada média e percentual | [Aula 3](Aula-03/README.md) |
 | 4 | Funções, módulos e boas práticas | Parâmetros e retorno, importação de módulos, responsabilidade de cada função, nomes, docstrings e `assert` | Em preparação |
 
-Na Aula 1, o trabalho é feito no VS Code com um assistente de IA ou em um chat que executa código. Nas aulas 2 a 4, as atividades usam notebooks no Google Colab. Cada uma dessas aulas tem dois notebooks: um de acompanhamento, com as células de prática vazias, e um completo, com o código implementado e os exercícios resolvidos.
+Na Aula 1, o trabalho é feito no VS Code com um assistente de IA ou em um chat que executa código. Nas aulas 2 a 4, as atividades usam notebooks no Google Colab ou no VS Code; a partir da Aula 3, eles usam também a biblioteca pandas. Cada uma dessas aulas tem dois notebooks: um de acompanhamento, com as células de prática vazias, e um completo, com o código implementado e os exercícios resolvidos.
 
 ## Materiais disponíveis
 
@@ -26,4 +26,8 @@ Na Aula 1, o trabalho é feito no VS Code com um assistente de IA ou em um chat 
   - [Notebook de acompanhamento](Aula-02/Aula-02-Fundamentos-de-Python.ipynb), com as células de prática vazias
   - [Notebook completo](Aula-02/Aula-02-Fundamentos-de-Python-Completo.ipynb), com o código implementado e os exercícios resolvidos
 
-Os materiais das aulas 3 e 4 serão adicionados à medida que forem preparados.
+- [Aula 3: estruturas de dados, pandas e indicadores da turma](Aula-03/README.md)
+  - [Notebook de acompanhamento](Aula-03/Aula-03-Estruturas-de-Dados-e-Operacoes-Basicas.ipynb), com as células de prática vazias
+  - [Notebook completo](Aula-03/Aula-03-Estruturas-de-Dados-e-Operacoes-Basicas-Completo.ipynb), com o código implementado e os exercícios resolvidos
+
+Os materiais da Aula 4 serão adicionados à medida que forem preparados.

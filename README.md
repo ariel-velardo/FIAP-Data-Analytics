@@ -27,7 +27,7 @@ Cada disciplina e cada aula tem um README que explica o que há na pasta e como 
 - [Fundamentos de Python para Dados e IA](Fase-02/Fundamentos-Python-Dados-IA/README.md)
   - [Aula 1: Uso da IA no mercado de trabalho](Fase-02/Fundamentos-Python-Dados-IA/Aula-01/README.md)
   - [Aula 2: Introdução a Python orientado a objetos e fundamentos da programação](Fase-02/Fundamentos-Python-Dados-IA/Aula-02/README.md)
-  - Aula 3: Estruturas de dados e operações básicas (materiais em preparação)
+  - [Aula 3: Estruturas de dados e operações básicas](Fase-02/Fundamentos-Python-Dados-IA/Aula-03/README.md)
   - Aula 4: Funções, módulos e boas práticas (materiais em preparação)
 
 ## Como baixar os arquivos
